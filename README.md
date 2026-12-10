@@ -1,4 +1,4 @@
-A simple tool for creating stop motion animation sequences using a webcam.
+Carole king half Mikey Dillow 
 
 Try it:
 
